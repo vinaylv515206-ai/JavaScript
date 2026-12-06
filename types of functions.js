@@ -184,7 +184,7 @@ a(
 )
 
 // 1 settimeout
-setTimeout(function a() {
+setTimeout(function a(){
     console.log("Time out")  // it excutes after 3 seconds and it also async function 
 }, 3000);
 
